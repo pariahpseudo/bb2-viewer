@@ -1,0 +1,2 @@
+# No external dependencies. Uses only the Python standard library (tkinter, ctypes, threading, etc.).
+# Note: tkinter is part of the standard library on most Python installers; it is not installed via pip.

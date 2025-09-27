@@ -1,0 +1,17 @@
+MIT License
+
+Copyright (c) 2025 pseuriah
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction...
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND...
+
+---
+
+Note:
+This project depends on the Beauto Balancer 2 communication DLL (CBB022HIDSDK.dll).
+That DLL is distributed by Vstone Co.,Ltd. under their own license terms.
+It is not included in this repository. Please download it separately from
+the official Beauto Balancer 2 website and comply with its license.
